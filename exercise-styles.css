@@ -1,0 +1,337 @@
+body {
+  background-color: rgb(27, 23, 23);
+}
+/* UBER REQUEST BUTTON */
+header {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    font-style: normal;
+    margin-bottom: 10px;
+}
+.request-button {
+  background-color: black;
+  border: 5px solid white;
+  color: white;
+  font-size: 8px;
+  height: 30px;
+  margin: 15px;
+  width: 70px;
+  cursor: pointer;
+}
+.request-button:hover {
+  background-color: rgb(63, 56, 56);
+  transition: background-color.015s;
+}
+
+/* AMAZON ADD TO CART BUTTON */
+.cart-button {
+  background-color: rgb(255, 216, 20);
+  border: 5px;
+  border-radius: 10px;
+  color: black;
+  font-size: 10px;
+  height: 20px;
+  width: 100%;
+}
+.cart-button:hover {
+  background-color: rgb(245, 205, 3);
+  transition: background-color 0.15s;
+}
+
+.div-tag {
+  background-color: white;
+  padding: 5px;
+  width: 109px;
+}
+
+/* GITHUB REGISTER BUTTON */
+.register-button {
+    background-color:rgb(46, 164, 79);
+    border:5px;
+    border-radius: 4px;
+    color:white;
+    cursor: pointer;    
+    font-size: 10px;
+    height: 25px;
+    width: 90px;
+}
+
+.div-git {
+    background-color: white;
+    padding:5px;
+    width: 90px;
+    height: 25 30px;
+}
+    
+    /* BOOSTRAP BUTTONS */
+    .strap {
+    background-color:white;;
+    padding: 5px;
+    width: 215px;
+
+    }
+
+    .started-button {
+       background-color:rgb(121, 82, 179);  
+       border:5px;
+       border-radius: 3px;
+         color:white;
+         font-size: 13px;
+       /* height: 30px;
+       width:100px; */
+       cursor: pointer;
+       padding-top: 8px;
+       padding-bottom: 8px;
+       padding-left: 10px;
+       padding-right: 15px;
+       transition: opacity 0.15s;
+    }
+    .started-button:hover {
+      background-color: yellow;
+      opacity: 0.6;
+      color: black;
+    }
+    .started-button:active{
+      color: green;
+    }
+
+
+    .download-button {
+        background-color:white;;  
+        border: 1px solid purple;
+        border-radius: 3px;
+        font-size:13px;
+        height: 30px;
+        margin-left: 6px;
+        width: 100px;
+    }
+
+    /* LINKEDLN */
+
+    .Linkedln {
+        background-color:white ;
+        width:290px;
+        padding: 2px;
+    }
+    .apply-button {
+        background-color: rgb(10, 102, 194);
+        border: none;
+        border-radius: 17px;
+        color: white;
+        cursor:pointer;
+        height: 30px;
+        margin: 7px;
+        width: 200px;
+    }
+    .apply-button:hover {
+      background-color:white;
+      border: 0.9px solid rgb(10, 102, 194);
+        color: rgb(10, 102, 194);
+        transition: background-color 0.15s, color 0.15s;
+    }
+    .save-button {
+        background-color: white;
+        border: 0.9px solid rgb(10, 102, 194);;
+        border-radius: 17px;
+        color:rgb(10, 102, 194);
+        cursor:pointer ;
+        height:30px ;
+        width: 60px;
+    }
+    .save-button:hover {
+        background-color:rgb(10, 102, 194);
+        color:white;
+        transition: background-color 0.15s, color 0.15s;
+    }
+    /* AMAZON PRODUCT BUTTONS */
+    .color-coded{
+        background-color:white;
+        width: 380px;
+    
+    }
+    .amz {
+           color:rgb(0, 113, 133) ;
+           margin-left: 10px;
+           font-size:18px;
+      } 
+      .amz:hover {
+        color: #ffff00
+      }
+        p {
+            font-size: 28px;
+            font-weight: bold;
+            margin: 10px;
+        }
+        .price {
+            color: rgb(0, 118, 0);
+            font-size: 17px;
+            font-weight: bold;
+            margin-left: 10px;
+            margin-bottom: 19px;
+        }
+        .deliver {
+            font-size: 15px;
+            margin-left: 10px;
+            margin-bottom: 15px;
+        }
+        .add {
+          background-color: rgb(255, 216, 20);
+          border: none;
+          border-radius: 15px;
+          font-size: 12px;
+          font-weight: bold;
+          height: 28px;
+          margin-left: 10px;
+          margin-right: 5px;
+          margin-bottom: 15px;
+          width: 115px;
+          cursor: pointer;
+          transition: opacity 0.15s;
+        }
+        .add:active {
+          opacity: 0.5
+        }
+        .buy {
+          background-color: rgb(255, 164, 28);
+          border: none;
+          border-radius: 15px;
+          font-size:12px;
+          font-weight : bold;
+          height: 28px;
+          width: 115px;
+          cursor: pointer;
+        }
+        .buy:hover {
+          box-shadow: 5px 5px 10px rgba(155, 15, 15, 0.2);
+        }
+
+        /* 27-11-2025 Topic: Styles
+         */
+         header {
+          margin-top: 10px;
+         }
+         .tahoma-font {
+          background-color: white;
+          font-family: tahoma;
+          font-style: bold;
+          font-size: 25px;
+          padding-left: 10px;
+          padding-top: 5px;
+          padding-bottom: 5px;
+          width: 260px;
+         }
+         .d {
+          background-color: white;
+          padding-bottom: 10px;
+          padding-top: 10px;
+          width: 330px;
+         }
+         .deals {
+          font-family: arial;
+          font-weight: bold;
+          font-size: 25px;
+         }
+         .p {
+          color:tomato;
+          font-family: arial;
+          font-size: 20px;
+          font-style: italic;
+         }
+  
+         .div-0 {
+          background-color:white;
+          padding-top:3px;
+          padding-bottom: 7px;
+          padding-right: 3px;
+          width: 300px;
+         }
+        .p-1 {
+          font-family: Verdana;
+          font-size: 18px;
+          font-weight:bold;
+          color:black;
+        }
+        .p-2 {
+          color: grey;
+          font-family: verdana;
+          font-size: 14px;
+        }
+        .p-3 {
+          font-family: verdana;
+          font-size: 15px;
+          margin-bottom: 15px;
+          margin-top: 15px;
+          color: grey black;
+        }
+        .btn-4 {
+          background-color: green;
+          margin-left: 8px;
+          border: none;
+          border-radius: 3px;
+          color: white;
+          font-family: verdana;
+          font-size: 11px;
+          font-weight: bold ;
+          padding-top: 6px;
+          padding-bottom: 6px;
+          padding-left:15px;
+        }
+        /* ARIAL FONT */
+        .div-f {
+          background-color: white;
+          padding-top: 5px;
+          padding-bottom: 5px;
+          width: 350px;
+        }
+       .p-f {
+        font-family: arial;
+        font-size: 23px;
+        text-align:center ;
+       }
+       .p-f2 {
+        font-family: arial;
+        font-size: 15px;
+        text-align: center;
+       }
+       .p-f3 {
+        font-family: arial;
+        font-size: 10px;
+        text-align:center;
+        color: rgb(137, 137, 231);
+        transition: 0.25s;
+        cursor:pointer;
+       }
+       .p-f3:hover {
+        color: black;
+        box-shadow: 10px 10px 10px 0.9;
+       }
+
+       /* excercise 5f */
+       .div-in {
+        background-color: white;
+        padding-top: 2px;
+        padding-bottom: 2px;
+        width: 260px;
+       }
+       .p-10 {
+        font-family:arial;
+        font-size: 29px;
+        font-weight: bold;
+       }
+       .s-1 {
+        color: grey;
+        font-size: 15px;
+       }
+       .p-11 {
+        color: green;
+        font-size: 15px;
+       }
+       .p-12 {
+        color: grey;
+        font-size:15px;
+        font-family: arial;
+       }
+       .s-2 {
+        color: tomato;
+       }
